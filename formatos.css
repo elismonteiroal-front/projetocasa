@@ -1,0 +1,74 @@
+*{  margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    background-color: rgba(122, 109, 13, 0.609);
+    padding: 15px;
+}
+
+.menu{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+.menu li{
+    margin: 0 30px;
+    color: white;
+    font-size: 20px;
+}
+.menu a{
+    text-decoration: none;
+    color: rgb(47, 12, 12);
+    font-family: sans-serif;
+    padding: 8px 15px;
+    transition: 0.2s;
+    background-color: rgba(136, 56, 30, 0.128);
+}
+.menu a:hover{
+    background-color: rgba(255, 179, 154, 0.128);
+    color: rgb(110, 20, 20);
+    font-size: 23px;
+}
+body{
+    background-image: url("https://cdn.pixabay.com/photo/2016/11/29/03/53/house-1867187_960_720.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    margin: 0;
+    font-family: sans-serif;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1200px;
+    margin: 10px auto;
+    padding: 2px;
+    background-color: rgba(227, 208, 201, 0.504);
+    border-radius: 7px;
+    font-family: sans-serif;
+    color: rgb(48, 2, 2);
+}
+h1{
+    text-align: center;
+    margin-bottom: 1px;
+    font-size: 25px;
+    font-family: sans-serif
+}
+.card{
+    width: 250px;
+    margin: 50px;
+    display: grid;
+    justify-content: center;
+    margin-top: 30px;
+    size: 200px;
+    text-align: center;
+
+}
+.card img{
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    transition: 0.2s;
+}
